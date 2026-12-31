@@ -1,0 +1,132 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Happy New Year</title><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&amp;family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"><style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);color-scheme:dark}
+*{box-sizing:inherit;margin:0}html,body{height:100%}
+body{overflow:hidden;background:radial-gradient(ellipse at 50% 75%,var(--bg,#5b1f96),#2d1163 55%,#190b42) #190b42;color:#fff;font:400 16px/1.7 "Plus Jakarta Sans",sans-serif;transition:.5s}
+body.end{background:radial-gradient(ellipse at 50% 105%,#b8603c,#76267f 32%,#2d1163 68%,#190b42) #190b42}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#s{position:relative;height:100%;overflow-y:auto;display:flex;flex-direction:column;align-items:center;justify-content:safe center;text-align:center;padding:40px 20px;transition:opacity .8s}
+h1,h2{font-weight:800;font-size:clamp(26px,6vw,48px);line-height:1.2;letter-spacing:-.02em}
+i,.g{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--gold,#ffc857)}
+.big{font-size:clamp(36px,9vw,84px);display:block}
+.in{animation:in 1s both}@keyframes in{from{opacity:0;transform:translateY(16px);filter:blur(6px)}}
+button.b{margin-top:28px;border:0;border-radius:99px;padding:14px 30px;font:700 15px "Plus Jakarta Sans",sans-serif;color:#3b1a00;background:linear-gradient(#ffd978,#f5a623);box-shadow:0 0 30px #f5a62388;cursor:pointer}
+.lan{width:110px;height:150px;border-radius:40% 40% 14% 14%;background:radial-gradient(ellipse at 50% 90%,#fff6c2,#ffc14d 45%,#e8741f);box-shadow:0 0 70px 20px #ff9d2e66;display:grid;place-items:center;font-size:52px;color:#e0452c;flex:none}
+.rise{animation:rise 4.5s ease-in-out both}@keyframes rise{0%{transform:translateY(60vh) scale(.5)}45%,60%{transform:none}100%{transform:translateY(-90vh) scale(.6)}}
+.rk{font-size:90px;animation:rk 2.4s ease-in both}@keyframes rk{0%{transform:translateY(30vh) rotate(-45deg);opacity:0}20%,50%{transform:rotate(-45deg);opacity:1}100%{transform:translateY(-80vh) rotate(-45deg)}}
+.card{margin-top:30px;width:min(300px,82vw);height:170px;border:0;border-radius:6px;background:linear-gradient(#fff4d6,#f3d9a4);color:#4a1d6b;font:italic 30px/1.2 "Instrument Serif",serif;padding:18px;box-shadow:0 20px 50px #0007;cursor:pointer;animation:flip .7s both}
+@keyframes flip{from{transform:perspective(700px) rotateY(90deg) scale(.6)}}
+.pol{background:#fff;padding:10px 10px 44px;width:min(230px,60vw);box-shadow:0 20px 45px #0008;flex:none}
+.pol div{aspect-ratio:3/4;background:linear-gradient(140deg,#ffb3c7,#7b4bc4) center/cover;display:grid;place-items:center;font-size:56px}
+.zoom{animation:zoom 2.4s both}@keyframes zoom{0%{transform:scale(.15) translateY(400px);opacity:0}30%,80%{transform:rotate(3deg)}100%{transform:scale(.3) translateY(300px);opacity:0}}
+.stack{display:flex;margin-top:24px}.stack .pol{width:96px;padding:5px 5px 18px;margin:0 -22px;transform:rotate(-8deg)}.stack .pol:nth-child(even){transform:rotate(7deg)}.stack .pol div{font-size:21px;white-space:nowrap}.pol div{white-space:nowrap}
+svg{width:170px;overflow:visible}.gl{transform-origin:50% 90%;animation:cl 1.4s .4s both}.gr{animation-name:cr}
+@keyframes cl{0%{transform:translateX(-60px)}55%{transform:translateX(9px) rotate(13deg)}}@keyframes cr{0%{transform:translateX(60px)}55%{transform:translateX(-9px) rotate(-13deg)}}
+@media(min-width:700px){.toast{flex-direction:row!important;gap:80px;text-align:left}}
+.cur::after{content:"";display:inline-block;width:7px;height:7px;margin-left:5px;border-radius:50%;background:#ffe08a;box-shadow:0 0 10px 4px #ffb02e}
+.letter{text-align:left;max-width:460px;width:100%}.letter p{margin:6px 0;min-height:1.7em}.letter .sg{display:block;text-align:right;font-size:30px}.letter .ps{color:var(--gold,#ffc857);margin-top:18px}
+.bundle{width:min(250px,64vw);margin-top:60px;overflow:visible;filter:drop-shadow(0 8px 14px #0007)}.r{transform-origin:515px 1670px;transition:transform .7s ease-in-out,opacity 1.2s}.r.go{transition:transform 1.3s ease-in,opacity 1.3s;opacity:0}
+.pop{width:40px;height:130px;background:repeating-linear-gradient(155deg,#ffc857 0 12px,#8e2f7e 12px 24px);clip-path:polygon(0 0,100% 0,58% 100%,42% 100%);position:absolute;bottom:14%;animation:in .5s both}
+.dots{letter-spacing:6px;font-size:12px;display:block;margin-top:10px;font-style:normal}
+.hang{display:flex;flex-direction:column;align-items:center}.hang span{width:2px;height:22px;background:#ffc857}.hang b{font-size:34px;color:#ffe9b0;line-height:1;text-shadow:0 0 16px #ffb02e}
+.link{margin-top:22px;background:none;border:0;color:#d9c6ff;cursor:pointer;font:13px "Plus Jakarta Sans",sans-serif}
+#ed{position:fixed;inset:0;overflow:auto;padding:24px 18px calc(40px + env(safe-area-inset-bottom,0px));background:#190b42;z-index:5}#ed[hidden]{display:none}#ed>*{display:block;max-width:480px;margin:0 auto 14px}
+label{font-size:13px;color:#d9c6ff}textarea,input{display:block;width:100%;margin-top:4px;padding:8px;border-radius:8px;border:1px solid #7b4bc4;background:#2d1163;color:#fff;font:15px "Plus Jakarta Sans",sans-serif}input[type=color]{height:44px}label img{width:90px;margin-top:6px}
+#back{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:10px;z-index:6;margin:0}#back[hidden]{display:none}
+#s>*{flex-shrink:0;max-width:100%}.card{height:auto;min-height:170px}
+.big.fin{font-size:clamp(32px,8.5vw,70px);line-height:1.25;margin:10px 0;text-wrap:balance}
+.big{text-wrap:balance;line-height:1.2;font-size:clamp(34px,9vw,72px);margin:8px 0}
+</style><body><canvas id="c"></canvas><main id="s"></main><div id="ed" hidden></div><button id="back" class="link" hidden></button><script>window.FINAL={"D":{"name":"Parama 💛🐼🫂🎀","from":"Un Parama🩵🫂🎀","hello":"Happy New Year, My Bestest Friend! 💛","sub":"I wanted to be the first to wish you, because my 2027 feels incomplete without you. 🥺","b1":"A Little Message for You ✨","wrote":"I have something special to tell you...","ltitle":"To My Most Precious Parama 💌","letter":"My Dear Parama 💛,\n\n2026 made you cry so many times, and I know I was one of the reasons. I'm truly sorry, Mah. ❤️‍🩹\n\nYou are not just my best friend. You're the one person I'm deeply connected to, emotionally and mentally. You're someone my heart feels comfortable with.\n\nI can't change what happened in 2026, but I promise to learn from my mistakes and never repeat them.\n\nIn 2027, I just want to see you smile more, laugh louder and be genuinely happy.\n\nI want to bring back the happiness we lost in 2026. 🥺\n\nAnd when we've rebuilt that trust, I hope you'll call me \"Parama 🩵🫂🎀\" again. 🥺\n\nI don't want to lose the special bond we share. I want to make it stronger and more beautiful in 2027. ❤️‍🩹\n\nLove you, My Thanga Parama 💛🫂🎀!!","b2":"My Little Wishes for You ✨","wishes":"Endless happiness and smiles 💛\nSuccess in everything you dream of ✨\nJoy in every little thing💃🕺","ptitle":"A Promise From My Heart 💎","pyear":"in 2027...","promises":"Choosing you, every single day👈\nNever making you feel alone🏝️\nProtecting your trust❤️‍🩹\nMaking more beautiful memories together 🫂\nYour loudest cheerleader🗣️📯","b3":"My New Year Toast 🥂","t1":"My first toast of 2027","t2":"Is to you, My Parama! 💛","t3":"And to a thousand more smiles together! 🥂","b4":"A Little Dream for Us ✨","phead":"More smiles, memories and happiness in 2027 📸\nI want to fill this with u","poem":"Every wish,\nevery promise,\nevery dream,\nevery moment…","lead":"Somehow, they all lead back to you. 💛","f1":"You're one of the best parts of my 2027! 💛","f2":"You are my Best bestestest frd🫂🐼.","f3":"Walking into 2027 with you in my life is my biggest blessing.\n\nI hope this year brings back the smile I missed seeing on your face.\n\nAnd one day, I hope you call me \"Parama 🩵🫂🎀\" just like before.\n\nNo more broken trust, no more unnecessary tears... Just happiness, love and beautiful memories.\n\nForever grateful to have you, Mah! 🥺💛💎\n\nHappy New Year, En Chella Parama! ❤️‍🩹","accent":"#ffc857","bg":"#5b1f96"},"P":["","",""]}</script><script>
+const DEF={"name": "Parama 💛🐼🫂🎀", "from": "Un Parama🩵🫂🎀", "hello": "Happy New Year, My Bestest Friend! 💛", "sub": "I wanted to be the first to wish you, because my 2027 feels incomplete without you. 🥺", "b1": "A Little Message for You ✨", "wrote": "I have something special to tell you...", "ltitle": "To My Most Precious Parama 💌", "letter": "My Dear Parama 💛,\n\n2026 made you cry so many times, and I know I was one of the reasons. I'm truly sorry, Mah. ❤️‍🩹\n\nYou are not just my best friend. You're the one person I'm deeply connected to, emotionally and mentally. You're someone my heart feels comfortable with.\n\nI can't change what happened in 2026, but I promise to learn from my mistakes and never repeat them.\n\nIn 2027, I just want to see you smile more, laugh louder and be genuinely happy.\n\nI want to bring back the happiness we lost in 2026. 🥺\n\nAnd when we've rebuilt that trust, I hope you'll call me \"Parama 💙🫂🎀\" again. 🥺\n\nI don't want to lose the special bond we share. I want to make it stronger and more beautiful in 2027. ❤️‍🩹\n\nLove you, My Thanga Parama 💛🫂🎀!!", "b2": "My Little Wishes for You ✨", "wishes": "Endless happiness and smiles 💛\nSuccess in everything you dream of ✨\nA heart full of peace and love 🫂\nJoy in every little thing💃🕺", "ptitle": "A Promise From My Heart 💎", "pyear": "in 2027...", "promises": "Choosing you, every single day👈\nNever making you feel alone🏝️\nProtecting your trust❤️‍🩹\nMaking more beautiful memories together 🫂\nYour loudest cheerleader🗣️📯", "b3": "My New Year Toast 🥂", "t1": "My first toast of 2027", "t2": "Is to you, My Parama! 💛", "t3": "And to a thousand more smiles together! 🥂", "b4": "A Little Dream for Us ✨", "phead": "More smiles, memories and happiness in 2027 📸\nI want to fill this with u", "poem": "Every wish,\nevery promise,\nevery dream,\nevery moment…", "lead": "Somehow, they all lead back to you. 💛", "f1": "You're one of the best parts of my 2027! 💛", "f2": "You are my Best bestestest frd🫂🐼.", "f3": "Walking into 2027 with you in my life is my biggest blessing.", "accent": "#ffc857", "bg": "#5b1f96"};
+const LABEL={name:"Avanga peru",from:"Unga peru",hello:"Mudhal thalaippu",sub:"Thalaippu keezha",b1:"Button 1",wrote:"Lantern text",ltitle:"Letter thalaippu",letter:"Letter (oru line = oru vari)",b2:"Button 2",wishes:"Rocket wishes (3 lines)",ptitle:"Promise thalaippu",pyear:"Promise varusham",promises:"Promises (oru line = oru card)",b3:"Button 3",t1:"Toast line 1",t2:"Toast line 2",t3:"Toast line 3",b4:"Button 4",phead:"Photos thalaippu",poem:"Kavidhai lines",lead:"Kavidhai mudivu",f1:"Kadaisi line 1",f2:"Kadaisi line 2",f3:"Kadaisi message",accent:"Gold colour",bg:"Background colour"};
+const F=window.FINAL,EDIT=!F,CODE=document.currentScript.textContent;let D={...DEF},PHOTOS=["photo1.jpg","photo2.jpg","photo3.jpg"],gen=0;
+try{const v=EDIT&&JSON.parse(localStorage.getItem('card'));if(v){Object.assign(D,v.D);PHOTOS=v.P}}catch(e){}
+const esc=t=>String(t).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';'),E=k=>esc(D[k]),lines=k=>D[k].split('\n').filter(l=>l.trim());
+function save(){try{localStorage.setItem('card',JSON.stringify({D,P:PHOTOS}))}catch(e){msg.textContent='Save aagala (idam paathala). Preview mattum velai seiyum.'}}
+function shrink(file,done){const im=new Image();im.onload=()=>{const k=Math.min(1,700/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);done(cv.toDataURL('image/jpeg',.8))};im.onerror=()=>msg.textContent='Indha photo open aagala. JPG / PNG try pannunga.';im.src=URL.createObjectURL(file)}
+function editor(){gen++;document.body.className='';s.innerHTML='';ed.hidden=false;back.hidden=true;
+ed.innerHTML='<h2>Unga card-a maathunga</h2>'+Object.keys(DEF).map(k=>`<label>${LABEL[k]}${k=='accent'||k=='bg'?`<input type="color" data-k="${k}" value="${E(k)}">`:`<textarea data-k="${k}" rows="${k=='letter'?7:/wishes|promises|poem/.test(k)?4:2}">${E(k)}</textarea>`}</label>`).join('')+
+PHOTOS.map((p,i)=>`<label>Photo ${i+1}${p?`<img src="${p}" alt="">`:''}<input type="file" accept="image/*" data-p="${i}"></label>`).join('')+'<button class="link" id="more">+ Innoru photo</button><button class="link" id="reset">Pazhaya maariye aakku</button><p id="msg"></p><button class="b" id="go">▶ Preview paaru</button><button class="b" id="dl">⬇ Download final</button>';dl.onclick=download;
+ed.querySelectorAll('[data-k]').forEach(el=>el.oninput=()=>{D[el.dataset.k]=el.value;theme();save()});
+ed.querySelectorAll('[data-p]').forEach(el=>el.onchange=()=>el.files[0]&&shrink(el.files[0],u=>{PHOTOS[el.dataset.p]=u;const y=ed.scrollTop;editor();ed.scrollTop=y;save()}));
+more.onclick=()=>{PHOTOS.push('');const y=ed.scrollTop;editor();ed.scrollTop=y};
+let sure=false;reset.onclick=()=>{if(!sure){sure=true;reset.textContent='Ellaam azhiyum. Innoru vaati thattunga';return}D={...DEF};PHOTOS=['','',''];save();theme();editor()};
+go.onclick=()=>{ed.hidden=true;back.hidden=false;gen++;run()}}
+async function download(){const S='script',j=JSON.stringify({D,P:PHOTOS}).replace(/</g,'\\u003c'),q=a=>document.querySelector(a).outerHTML;
+const html='<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Happy New Year</title>'+q('link[href*=fonts]')+[...document.querySelectorAll('style')].find(e=>e.textContent.includes('#ed{')).outerHTML+'<body><canvas id="c"></canvas><main id="s"></main><div id="ed" hidden></div><button id="back" class="link" hidden></button><'+S+'>window.FINAL='+j+'</'+S+'><'+S+'>'+CODE+'</'+S+'>';
+try{const d=window.claude&&await window.claude.use('downloads');if(d)await d.save({filename:'new-year.html',data:html});else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='new-year.html';a.click()}}catch(e){msg.textContent='Download aagala, thirumba try pannunga.'}}
+function theme(){const r=document.documentElement.style;r.setProperty('--gold',D.accent);r.setProperty('--bg',D.bg)}
+const s=document.getElementById('s'),c=document.getElementById('c'),x=c.getContext('2d');
+const R=Math.random,wait=ms=>{const g=gen;return new Promise(r=>setTimeout(()=>g===gen&&r(),ms))};
+let W,H,P=[];const fit=()=>{W=c.width=innerWidth;H=c.height=innerHeight};fit();onresize=fit;
+const stars=[...Array(160)].map(()=>[R(),R(),R()*1.6,R()*6]);
+const lan=[...Array(22)].map(()=>[R(),R(),5+R()*9,.0004+R()*.0008]);
+function burst(px,py,n=70,g=.03){for(let k=0;k<n;k++){const a=R()*7,v=1+R()*4;P.push({x:px,y:py,a:Math.cos(a)*v,b:Math.sin(a)*v,l:1,g,c:['#ffc857','#fff','#ff7ab6','#b98cff'][k%4]})}}
+function ring(px,py,heart){for(let k=0;k<48;k++){const a=k/48*6.283,u=heart?Math.sin(a)**3*1.6:Math.cos(a)*1.6,v=heart?-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))/10:Math.sin(a)*1.6;P.push({x:px,y:py,a:u*1.5,b:v*1.5,l:1,g:.004,c:heart?'#ffd3e6':'#ffe08a'})}}
+function confetti(){for(let k=0;k<110;k++)P.push({x:W*(.35+R()*.3),y:H,a:(R()-.5)*7,b:-6-R()*9,l:1.6,g:.13,c:['#ffc857','#ff7ab6','#b98cff','#ff9a3c'][k%4]})}
+function draw(t){x.clearRect(0,0,W,H);x.fillStyle='#fff';
+for(const [a,b,r,p] of stars){x.globalAlpha=.25+.6*Math.abs(Math.sin(t/900+p));x.fillRect(a*W,b*H,r,r)}
+for(const l of lan){l[1]-=l[3];if(l[1]<-.05)l[1]=1.05;const px=(l[0]<.5?l[0]*.5:.5+l[0]*.5)*W+Math.sin(t/1200+l[2])*8,py=l[1]*H;x.globalAlpha=.85;x.shadowColor=x.fillStyle='#ffa436';x.shadowBlur=18;x.beginPath();x.roundRect?x.roundRect(px,py,l[2],l[2]*1.4,4):x.rect(px,py,l[2],l[2]*1.4);x.fill()}
+x.shadowBlur=0;P=P.filter(p=>p.l>0);for(const p of P){p.x+=p.a;p.y+=p.b;p.b+=p.g;p.a*=.98;p.l-=.012;x.globalAlpha=Math.max(p.l,0);x.fillStyle=p.c;x.fillRect(p.x,p.y,3,3)}
+requestAnimationFrame(draw)}requestAnimationFrame(draw);
+
+const add=(h,cls='in',to=s)=>{const d=document.createElement('div');d.className=cls;d.innerHTML=h;to.append(d);return d};
+async function scene(){s.style.opacity=0;await wait(800);s.innerHTML='';s.scrollTop=0;s.style.opacity=1}
+async function type(h,text,to){const e=add(h,'',to);const t=e.querySelector('[data-t]')||e.firstElementChild||e;t.classList.add('cur');for(const ch of text){t.textContent+=ch;s.scrollTop=s.scrollHeight;await wait(30)}t.classList.remove('cur')}
+const btn=label=>new Promise(r=>{const b=document.createElement('button');b.className='b in';b.textContent=label;b.onclick=()=>{b.disabled=true;burst(W/2,H*.7,40);r()};s.append(b);s.scrollTop=s.scrollHeight});
+const pol=(i,cls)=>`<div class="pol ${cls}"><div ${PHOTOS[i]?`style="background-image:url('${PHOTOS[i]}')"`:''}>${PHOTOS[i]?'':['🩵','🎀','💛'][i%3]}</div></div>`;
+
+const bundle=()=>{const G='url(#au)';
+const star=(x,y,r)=>`<path d="M${x} ${y-r}Q${x} ${y} ${x+r} ${y}Q${x} ${y} ${x} ${y+r}Q${x} ${y} ${x-r} ${y}Q${x} ${y} ${x} ${y-r}" fill="#ffe9a0"/>`;
+const deco=[[[-22,-300],[28,-260],[-30,-205],[25,-165],[-18,-110],[30,-80]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="11" fill="#ffc94a"/>`).join(''),
+star(-8,-260,55)+star(-8,-260,20)+star(20,-120,28),
+[-290,-228,-166,-104].map(y=>`<path d="M-58 ${y}L58 ${y+26}v24L-58 ${y+24}z" fill="${G}"/>`).join('')];
+const rocket=(i,L,a,col)=>`<g class="r" style="transform:rotate(${a}deg)"><path d="M515 1670v-${L}" stroke="#f4c25a" stroke-width="24"/><path d="M515 1670v-${L}" stroke="#9c2f55" stroke-width="24" stroke-dasharray="9 19"/><g transform="translate(515 ${1670-L})"><rect x="-58" y="-355" width="116" height="320" rx="14" fill="${col}"/><path d="M-52-380Q-20-450 0-500Q20-450 52-380z" fill="${col}"/>${deco[i]}<path d="M-18-345V-50M-6-478L-20-390" stroke="#fff" stroke-opacity=".3" stroke-width="13" stroke-linecap="round"/><rect x="-68" y="-388" width="136" height="48" rx="9" fill="${G}"/><rect x="-68" y="-48" width="136" height="48" rx="9" fill="${G}"/></g></g>`;
+return `<svg class="bundle" viewBox="180 750 780 1030"><defs><linearGradient id="au"><stop stop-color="#b9791a"/><stop offset=".4" stop-color="#ffe083"/><stop offset="1" stop-color="#c8861f"/></linearGradient><linearGradient id="pu"><stop stop-color="#3d1466"/><stop offset=".4" stop-color="#7a35ab"/><stop offset="1" stop-color="#36115c"/></linearGradient><linearGradient id="rd"><stop stop-color="#7d1238"/><stop offset=".4" stop-color="#d63663"/><stop offset="1" stop-color="#781037"/></linearGradient></defs>${rocket(0,320,-27,'url(#pu)')}${rocket(1,400,0,'url(#rd)')}${rocket(2,310,30,'url(#pu)')}<circle cx="366" cy="1480" r="30" fill="#ffe45c"/><path d="M515 1672l-20 85M520 1672l-55 65M520 1672l32 75" stroke="${G==''?'':'#e9a93a'}" stroke-width="24" stroke-linecap="round"/><path d="M515 1665C420 1650 390 1575 430 1567C475 1565 500 1625 515 1665C550 1600 610 1575 628 1610C640 1665 570 1695 515 1665z" fill="#f6bc45"/><circle cx="516" cy="1668" r="30" fill="#dc9a2c"/></svg>`};
+
+async function run(){
+document.body.className='';s.innerHTML='';
+add('<small class="g">from '+E('from')+'</small>');
+await type('<h1 data-t></h1>',D.hello);
+add('<i class="big">'+E('name')+'</i>');await wait(900);
+await type('<p></p>',D.sub);
+await btn(D.b1);
+
+await scene();add('<p>'+E('wrote')+'</p>');add('<div class="lan">♥</div>','rise');
+await wait(3600);ring(W*.3,H*.3);await wait(400);ring(W*.72,H*.27,true);await wait(1200);
+
+await scene();const L=add('<h2>'+E('ltitle')+'</h2>','letter in');
+const LETTER=lines('letter');for(let i=0;i<LETTER.length;i++){await type(`<p class="${i==LETTER.length-1?'ps':''}"></p>`,LETTER[i],L);await wait(350)}
+add('<i class="sg">— '+E('from')+'</i>','in',L);await btn(D.b2);
+
+await scene();const title=add('<h2 class="g">&nbsp;</h2>','');
+add(bundle());
+const rs=[...s.querySelectorAll('.r')];await wait(1200);
+const WISHES=lines('wishes');for(let i=0;i<WISHES.length;i++){title.textContent=WISHES[i];title.className='in';if(i&&i%3==0){s.querySelector('.bundle').outerHTML=bundle();await wait(700)}const r=s.querySelectorAll('.r')[i%3];r.classList.add('go');r.style.transform+=' translateY(-2000px)';await wait(1100);ring(W*(.2+.3*(i%3)),H*.22,i==1);await wait(600);title.className='';title.offsetWidth}
+await wait(600);
+
+await scene();add(`<h2>${E('ptitle')}<br><i>${E('pyear')}</i></h2>`);const pop=add('','pop');await wait(700);burst(W/2,H*.68,160,.05);await wait(900);pop.remove();
+const PROMISES=lines('promises');if(!PROMISES.length)PROMISES.push('♥');const card=document.createElement('button');card.className='card';s.append(card);const tip=add('<p>Tap the card</p>');
+await new Promise(done=>{let n=0;const show=()=>{card.innerHTML='♥<br>'+esc(PROMISES[n])+'<span class="dots">'+PROMISES.map((_,i)=>i==n?'●':'○').join('')+'</span>';card.style.animation='none';card.offsetWidth;card.style.animation='';burst(W/2,H/2,35,0)};
+card.onclick=()=>{if(++n<PROMISES.length)show();else{card.onclick=null;tip.remove();done()}};show()});
+await btn(D.b3);
+
+await scene();const glass=(cls,px)=>`<g class="gl ${cls}"><path d="M${px} 10h34q2 75-17 80q-19-5-17-80" fill="#fff2" stroke="#fff9" stroke-width="2"/><path d="M${px+2} 34h30q-2 49-15 53q-13-4-15-53" fill="#ffd25e"/><path d="M${px+17} 90v75m-17 2h34" stroke="#fff9" stroke-width="3"/></g>`;
+const row=add(`<div><h2>${E('t1')}<br><i>${E('t2')}</i></h2><p>${E('t3')}</p></div><svg viewBox="0 0 130 180">${glass('',20)}${glass('gr',76)}</svg>`,'toast in');row.style.cssText='display:flex;flex-direction:column;align-items:center;gap:30px';
+await wait(1200);burst(W/2,H*.45,60);await btn(D.b4);
+
+await scene();const head='<h2>'+E('phead')+'</h2>';
+const hang=n=>{s.innerHTML='';add(head,'');add('<div class="lan">♥</div><span></span><b>♥</b>','hang');add(PHOTOS.slice(0,n).map((_,i)=>pol(i,'')).join(''),'stack')};
+hang(0);await wait(1600);
+for(let i=0;i<PHOTOS.length;i++){s.innerHTML='';add(head,'');add(pol(i,'zoom'),'');await wait(2400);hang(i+1);await wait(900)}
+await wait(1200);
+
+await scene();document.body.className='end';
+for(const l of lines('poem').map(esc)){add('<i style="font-size:28px">'+l+'</i>');await wait(900)}
+add('<p>'+E('lead')+'</p>');await wait(2200);
+await scene();add('<p>'+E('lead')+'</p>');await type('<h1></h1>',D.f1);add('<i class="big fin">'+E('f2')+'</i>');await wait(1200);
+add('<p>'+E('f3')+'</p>');await wait(1200);add('<i style="font-size:30px">— '+E('from')+'</i>');
+for(let k=0;k<4;k++){burst(W*(.15+R()*.7),H*(.15+R()*.6));await wait(400)}
+confetti();await wait(900);const again=document.createElement('button');again.className='link in';again.textContent='↻ Watch again';again.onclick=run;s.append(again)}
+if(F){Object.assign(D,F.D);PHOTOS=F.P;back.hidden=true}back.onclick=editor;theme();
+Promise.all(PHOTOS.map((p,i)=>new Promise(r=>{if(!p)return r();const im=new Image();im.onload=r;im.onerror=()=>{PHOTOS[i]='';r()};im.src=p}))).then(()=>EDIT?editor():run());
+</script>
